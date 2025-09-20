@@ -1,0 +1,5 @@
+*.pem
+*.swp
+venv-lpr/
+.lgd-nfy0
+__pycache__/
